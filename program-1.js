@@ -37,10 +37,10 @@ class Calculator {
 
 // Example usage
 let calc1 = new Calculator(10, 5, "add");
-console.log(calc1.calculate()); // 15
+console.log(calc1.calculate());
 
 let calc2 = new Calculator(20, 4, "division");
-console.log(calc2.calculate()); // 5
+console.log(calc2.calculate());
 
 let calc3 = new Calculator(12, 0, "div");
-console.log(calc3.calculate()); // Error: Division by zero!
+console.log(calc3.calculate());
